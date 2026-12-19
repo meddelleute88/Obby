@@ -1,0 +1,6 @@
+{
+  "name": "Mega Obby",
+  "description": "Ein gigantisches kurviges 3D-Parkour-Spiel mit 40 Welten, Wolken-Festung, Olymp-Zitadelle, verbotenen Kill-Platten, Copyright-freier Musik, Sofort-Respawn und komplettem Luau-Export für Roblox Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
